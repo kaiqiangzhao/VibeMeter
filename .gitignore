@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Build and distribution output
+dist/
+*.app
+*.appex
+*.xcarchive
+*.dmg
+
+# Local automation/tooling state
+.superpowers/
+
+# Signing material
+*.cer
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Local configuration overrides
+*.local.xcconfig
+
+.tmp/
