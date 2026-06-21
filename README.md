@@ -1,6 +1,8 @@
 # VibeMeter
 
-VibeMeter is a macOS app with desktop widgets for viewing local Codex and Claude Code usage. It summarizes message counts, token totals, and recent trends without uploading usage data.
+VibeMeter is a macOS app with desktop widgets for viewing local Codex and Claude Code usage. It summarizes message counts, token totals, and recent trends without uploading usage data. 
+
+A standalone shell script is also included — you can get usage stats without installing the app.
 
 ## Why
 
