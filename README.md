@@ -2,6 +2,14 @@
 
 VibeMeter is a macOS app with desktop widgets for viewing local Codex and Claude Code usage. It summarizes message counts, token totals, and recent trends without uploading usage data.
 
+## Why
+
+VibeMeter was born from a simple question: **How much do I rely on AI in my daily work?**
+
+Instead of guessing, let data speak. VibeMeter quantifies the level of AI automation by tracking the number of messages sent to AI Agents (Codex, Claude Code, etc.) each day. **Fewer messages mean higher automation** — the AI can accomplish more work independently without frequent human intervention. More messages indicate that the AI still requires substantial human guidance to complete tasks.
+
+This metric also serves as self-motivation. Watching the daily message trend chart, you'll be prompted to think: How can I make AI work more autonomously? Which tasks can require less human intervention? The goal is to reduce message count over time, achieving higher and higher automation.
+
 ## Features
 
 - Tracks Codex and Claude Code message counts.
