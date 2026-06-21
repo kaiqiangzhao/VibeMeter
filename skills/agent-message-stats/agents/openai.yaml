@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Message Stats"
+  short_description: "Report agent message and token stats"
+  default_prompt: "Use $agent-message-stats to show today's and last 7 days' Codex and Claude Code message and token usage."

@@ -125,7 +125,9 @@ private struct CachedParsedJSONLFile: Codable {
 }
 
 private struct ParsedJSONLFileCache: Codable {
-    var version = 4
+    static let currentVersion = 5
+
+    var version = currentVersion
     var files: [String: CachedParsedJSONLFile] = [:]
 }
 
@@ -140,7 +142,7 @@ private final class ParsedJSONLFileCacheStore {
         self.fileManager = fileManager
         if let data = try? Data(contentsOf: url),
            let decoded = try? JSONDecoder.vibeMeter.decode(ParsedJSONLFileCache.self, from: data),
-           decoded.version == 4 {
+           decoded.version == ParsedJSONLFileCache.currentVersion {
             cache = decoded
         } else {
             cache = ParsedJSONLFileCache()

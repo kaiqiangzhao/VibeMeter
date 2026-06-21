@@ -22,6 +22,27 @@ Open the DMG, then drag `VibeMeter.app` into `Applications`.
 
 Local builds may show the normal macOS first-launch confirmation.
 
+## Use Without The App
+
+If you do not want to install the macOS app, you can use the standalone `agent-message-stats` skill:
+
+```sh
+mkdir -p ~/.codex/skills
+cp -R skills/agent-message-stats ~/.codex/skills/
+```
+
+Then start a new Codex session and ask:
+
+```text
+Use $agent-message-stats 查询今天和近 7 日 agent 消息数和 token 消耗
+```
+
+You can also run the bundled script directly:
+
+```sh
+sh skills/agent-message-stats/scripts/run_agent_message_stats.sh
+```
+
 ## Use
 
 1. Launch `VibeMeter`.

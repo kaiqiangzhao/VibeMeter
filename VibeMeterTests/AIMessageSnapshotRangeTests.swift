@@ -347,7 +347,7 @@ final class AIMessageSnapshotRangeTests: XCTestCase {
             cacheFiles[path] = value
         }
         let cache: [String: Any] = [
-            "version": 4,
+            "version": 5,
             "files": cacheFiles
         ]
         let data = try JSONSerialization.data(withJSONObject: cache, options: [.prettyPrinted, .sortedKeys])
